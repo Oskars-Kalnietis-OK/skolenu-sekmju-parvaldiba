@@ -1,0 +1,1 @@
+# skolenu-sekmju-parvaldiba
